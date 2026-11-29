@@ -587,3 +587,6 @@ Updated the rate limiter in `src/middleware.py` to use a token bucket algorithm 
 
 ## 2026-11-29
 In `src/aggregator.py`, sliding window calculations were updated to prevent memory accumulation during long-running daemon execution.
+
+## 2026-11-29
+The environment loader in `src/config.py` validates required API keys on startup rather than deferring failure to the first telemetry call.
