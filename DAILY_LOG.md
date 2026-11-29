@@ -602,3 +602,6 @@ The SQLite backend in `src/db.py` uses WAL mode to support concurrent writes dur
 
 ## 2026-11-29
 The SQLite backend in `src/db.py` uses WAL mode to support concurrent writes during high-frequency telemetry logging without locking errors.
+
+## 2026-11-29
+In `src/models.py`, the CostEntry schema was extended to include a `region` field for multi-region cost breakdowns.
