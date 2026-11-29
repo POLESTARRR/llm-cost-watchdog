@@ -593,3 +593,6 @@ The environment loader in `src/config.py` validates required API keys on startup
 
 ## 2026-11-29
 In `dashboard/app.py`, date range filtering uses timezone-naive ISO strings which can cause edge-case discrepancies for users behind UTC.
+
+## 2026-11-29
+Optimized SQL indexing on the `requests` table in `src/db.py` to speed up daily cost aggregation queries.
