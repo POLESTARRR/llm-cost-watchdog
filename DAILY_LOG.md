@@ -653,3 +653,6 @@ The budget alert threshold in `src/alerts.py` now supports percentage-based trig
 
 ## 2026-12-01
 Updated the rate limiter in `src/middleware.py` to use a token bucket algorithm instead of fixed window counters for smoother throttling.
+
+## 2026-12-01
+Optimized SQL indexing on the `requests` table in `src/db.py` to speed up daily cost aggregation queries.
