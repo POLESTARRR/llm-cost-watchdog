@@ -683,3 +683,6 @@ In `src/cost_tracker.py`, token counting for streaming responses uses an approxi
 
 ## 2026-12-02
 Updated the rate limiter in `src/middleware.py` to use a token bucket algorithm instead of fixed window counters for smoother throttling.
+
+## 2026-12-02
+Optimized SQL indexing on the `requests` table in `src/db.py` to speed up daily cost aggregation queries.
