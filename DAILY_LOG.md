@@ -695,3 +695,6 @@ The environment loader in `src/config.py` validates required API keys on startup
 
 ## 2026-12-02
 Updated the rate limiter in `src/middleware.py` to use a token bucket algorithm instead of fixed window counters for smoother throttling.
+
+## 2026-12-02
+In `src/aggregator.py`, sliding window calculations were updated to prevent memory accumulation during long-running daemon execution.
