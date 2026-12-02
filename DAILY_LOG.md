@@ -668,3 +668,6 @@ The cache invalidation logic in `src/telemetry.py` now respects provider-specifi
 
 ## 2026-12-02
 The CLI command in `ccost_cli.py` now supports outputting cost summaries in CSV format for easier spreadsheet export.
+
+## 2026-12-02
+In `src/models.py`, the CostEntry schema was extended to include a `region` field for multi-region cost breakdowns.
