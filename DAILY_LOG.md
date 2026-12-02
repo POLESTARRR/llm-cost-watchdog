@@ -689,3 +689,6 @@ Optimized SQL indexing on the `requests` table in `src/db.py` to speed up daily 
 
 ## 2026-12-02
 Added exception handling in `src/alerts.py` to prevent webhook dispatch failures from crashing the main background monitoring loop.
+
+## 2026-12-02
+The environment loader in `src/config.py` validates required API keys on startup rather than deferring failure to the first telemetry call.
