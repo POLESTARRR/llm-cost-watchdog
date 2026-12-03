@@ -704,3 +704,6 @@ Added retry logic with exponential backoff in `src/providers/openai.py` for tran
 
 ## 2026-12-03
 In `dashboard/app.py`, date range filtering uses timezone-naive ISO strings which can cause edge-case discrepancies for users behind UTC.
+
+## 2026-12-03
+Refactored cost calculation logic in `src/pricing.py` to cache model pricing rates for 24 hours, reducing redundant lookups.
