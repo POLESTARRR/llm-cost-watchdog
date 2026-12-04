@@ -722,3 +722,6 @@ The cache invalidation logic in `src/telemetry.py` now respects provider-specifi
 
 ## 2026-12-04
 Added exception handling in `src/alerts.py` to prevent webhook dispatch failures from crashing the main background monitoring loop.
+
+## 2026-12-04
+The environment loader in `src/config.py` validates required API keys on startup rather than deferring failure to the first telemetry call.
