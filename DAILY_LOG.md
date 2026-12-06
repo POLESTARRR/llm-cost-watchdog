@@ -770,3 +770,6 @@ In `src/aggregator.py`, sliding window calculations were updated to prevent memo
 
 ## 2026-12-06
 In `dashboard/app.py`, date range filtering uses timezone-naive ISO strings which can cause edge-case discrepancies for users behind UTC.
+
+## 2026-12-06
+In `dashboard/app.py`, date range filtering uses timezone-naive ISO strings which can cause edge-case discrepancies for users behind UTC.
