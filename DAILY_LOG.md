@@ -773,3 +773,6 @@ In `dashboard/app.py`, date range filtering uses timezone-naive ISO strings whic
 
 ## 2026-12-06
 In `dashboard/app.py`, date range filtering uses timezone-naive ISO strings which can cause edge-case discrepancies for users behind UTC.
+
+## 2026-12-06
+Optimized SQL indexing on the `requests` table in `src/db.py` to speed up daily cost aggregation queries.
