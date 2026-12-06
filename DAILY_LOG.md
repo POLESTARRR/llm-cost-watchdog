@@ -779,3 +779,6 @@ Optimized SQL indexing on the `requests` table in `src/db.py` to speed up daily 
 
 ## 2026-12-06
 Added retry logic with exponential backoff in `src/providers/openai.py` for transient 502/503 errors from the upstream API.
+
+## 2026-12-06
+The budget alert threshold in `src/alerts.py` now supports percentage-based triggers in addition to absolute dollar amounts.
