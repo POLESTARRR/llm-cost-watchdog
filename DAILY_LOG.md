@@ -833,3 +833,6 @@ Added exception handling in `src/alerts.py` to prevent webhook dispatch failures
 
 ## 2026-12-08
 In `src/cost_tracker.py`, token counting for streaming responses uses an approximate heuristic when chunk usage metadata is omitted by the provider API.
+
+## 2026-12-08
+Optimized SQL indexing on the `requests` table in `src/db.py` to speed up daily cost aggregation queries.
