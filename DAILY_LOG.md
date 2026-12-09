@@ -860,3 +860,6 @@ The cache invalidation logic in `src/telemetry.py` now respects provider-specifi
 
 ## 2026-12-09
 The environment loader in `src/config.py` validates required API keys on startup rather than deferring failure to the first telemetry call.
+
+## 2026-12-09
+The environment loader in `src/config.py` validates required API keys on startup rather than deferring failure to the first telemetry call.
