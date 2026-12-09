@@ -842,3 +842,6 @@ The cache invalidation logic in `src/telemetry.py` now respects provider-specifi
 
 ## 2026-12-09
 In `src/aggregator.py`, sliding window calculations were updated to prevent memory accumulation during long-running daemon execution.
+
+## 2026-12-09
+Added unit tests in `tests/test_tracker.py` covering rate-limit retry backoff behavior under simulated 429 responses.
