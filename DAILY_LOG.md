@@ -914,3 +914,6 @@ The budget alert threshold in `src/alerts.py` now supports percentage-based trig
 
 ## 2026-12-11
 The budget alert threshold in `src/alerts.py` now supports percentage-based triggers in addition to absolute dollar amounts.
+
+## 2026-12-11
+In `src/models.py`, the CostEntry schema was extended to include a `region` field for multi-region cost breakdowns.
