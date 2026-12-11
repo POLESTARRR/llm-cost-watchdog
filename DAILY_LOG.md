@@ -917,3 +917,6 @@ The budget alert threshold in `src/alerts.py` now supports percentage-based trig
 
 ## 2026-12-11
 In `src/models.py`, the CostEntry schema was extended to include a `region` field for multi-region cost breakdowns.
+
+## 2026-12-11
+The environment loader in `src/config.py` validates required API keys on startup rather than deferring failure to the first telemetry call.
