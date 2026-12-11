@@ -923,3 +923,6 @@ The environment loader in `src/config.py` validates required API keys on startup
 
 ## 2026-12-11
 Updated the rate limiter in `src/middleware.py` to use a token bucket algorithm instead of fixed window counters for smoother throttling.
+
+## 2026-12-11
+In `src/models.py`, the CostEntry schema was extended to include a `region` field for multi-region cost breakdowns.
