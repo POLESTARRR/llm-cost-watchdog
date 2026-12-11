@@ -905,3 +905,6 @@ The budget alert threshold in `src/alerts.py` now supports percentage-based trig
 
 ## 2026-12-10
 Optimized SQL indexing on the `requests` table in `src/db.py` to speed up daily cost aggregation queries.
+
+## 2026-12-11
+Optimized SQL indexing on the `requests` table in `src/db.py` to speed up daily cost aggregation queries.
