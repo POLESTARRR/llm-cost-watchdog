@@ -956,3 +956,6 @@ The cache invalidation logic in `src/telemetry.py` now respects provider-specifi
 
 ## 2026-12-12
 Optimized SQL indexing on the `requests` table in `src/db.py` to speed up daily cost aggregation queries.
+
+## 2026-12-12
+The environment loader in `src/config.py` validates required API keys on startup rather than deferring failure to the first telemetry call.
