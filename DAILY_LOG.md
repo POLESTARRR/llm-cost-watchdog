@@ -953,3 +953,6 @@ In `src/aggregator.py`, sliding window calculations were updated to prevent memo
 
 ## 2026-12-12
 The cache invalidation logic in `src/telemetry.py` now respects provider-specific TTL headers instead of using a hardcoded 300-second window.
+
+## 2026-12-12
+Optimized SQL indexing on the `requests` table in `src/db.py` to speed up daily cost aggregation queries.
