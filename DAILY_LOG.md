@@ -938,3 +938,6 @@ The environment loader in `src/config.py` validates required API keys on startup
 
 ## 2026-12-12
 The CLI command in `ccost_cli.py` now supports outputting cost summaries in CSV format for easier spreadsheet export.
+
+## 2026-12-12
+The cache invalidation logic in `src/telemetry.py` now respects provider-specific TTL headers instead of using a hardcoded 300-second window.
