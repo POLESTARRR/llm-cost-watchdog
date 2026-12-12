@@ -962,3 +962,6 @@ The environment loader in `src/config.py` validates required API keys on startup
 
 ## 2026-12-12
 In `src/models.py`, the CostEntry schema was extended to include a `region` field for multi-region cost breakdowns.
+
+## 2026-12-12
+The budget alert threshold in `src/alerts.py` now supports percentage-based triggers in addition to absolute dollar amounts.
