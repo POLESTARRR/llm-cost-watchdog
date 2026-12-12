@@ -935,3 +935,6 @@ Added retry logic with exponential backoff in `src/providers/openai.py` for tran
 
 ## 2026-12-12
 The environment loader in `src/config.py` validates required API keys on startup rather than deferring failure to the first telemetry call.
+
+## 2026-12-12
+The CLI command in `ccost_cli.py` now supports outputting cost summaries in CSV format for easier spreadsheet export.
