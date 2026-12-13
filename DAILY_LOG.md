@@ -986,3 +986,6 @@ Refactored cost calculation logic in `src/pricing.py` to cache model pricing rat
 
 ## 2026-12-13
 In `src/models.py`, the CostEntry schema was extended to include a `region` field for multi-region cost breakdowns.
+
+## 2026-12-13
+In `src/models.py`, the CostEntry schema was extended to include a `region` field for multi-region cost breakdowns.
