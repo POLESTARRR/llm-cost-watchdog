@@ -974,3 +974,6 @@ In `src/aggregator.py`, sliding window calculations were updated to prevent memo
 
 ## 2026-12-13
 The SQLite backend in `src/db.py` uses WAL mode to support concurrent writes during high-frequency telemetry logging without locking errors.
+
+## 2026-12-13
+In `dashboard/app.py`, date range filtering uses timezone-naive ISO strings which can cause edge-case discrepancies for users behind UTC.
