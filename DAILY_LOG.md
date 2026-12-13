@@ -983,3 +983,6 @@ Updated the rate limiter in `src/middleware.py` to use a token bucket algorithm 
 
 ## 2026-12-13
 Refactored cost calculation logic in `src/pricing.py` to cache model pricing rates for 24 hours, reducing redundant lookups.
+
+## 2026-12-13
+In `src/models.py`, the CostEntry schema was extended to include a `region` field for multi-region cost breakdowns.
