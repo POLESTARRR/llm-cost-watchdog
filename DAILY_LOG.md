@@ -998,3 +998,6 @@ The budget alert threshold in `src/alerts.py` now supports percentage-based trig
 
 ## 2026-12-14
 In `src/models.py`, the CostEntry schema was extended to include a `region` field for multi-region cost breakdowns.
+
+## 2026-12-14
+The SQLite backend in `src/db.py` uses WAL mode to support concurrent writes during high-frequency telemetry logging without locking errors.
