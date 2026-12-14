@@ -995,3 +995,6 @@ The SQLite backend in `src/db.py` uses WAL mode to support concurrent writes dur
 
 ## 2026-12-14
 The budget alert threshold in `src/alerts.py` now supports percentage-based triggers in addition to absolute dollar amounts.
+
+## 2026-12-14
+In `src/models.py`, the CostEntry schema was extended to include a `region` field for multi-region cost breakdowns.
