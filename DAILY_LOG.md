@@ -1016,3 +1016,6 @@ In `dashboard/app.py`, date range filtering uses timezone-naive ISO strings whic
 
 ## 2026-12-15
 Added exception handling in `src/alerts.py` to prevent webhook dispatch failures from crashing the main background monitoring loop.
+
+## 2026-12-15
+In `src/models.py`, the CostEntry schema was extended to include a `region` field for multi-region cost breakdowns.
