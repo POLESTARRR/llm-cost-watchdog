@@ -1037,3 +1037,6 @@ The CLI command in `ccost_cli.py` now supports outputting cost summaries in CSV 
 
 ## 2026-12-16
 In `src/aggregator.py`, sliding window calculations were updated to prevent memory accumulation during long-running daemon execution.
+
+## 2026-12-16
+The environment loader in `src/config.py` validates required API keys on startup rather than deferring failure to the first telemetry call.
