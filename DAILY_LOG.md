@@ -1046,3 +1046,6 @@ The budget alert threshold in `src/alerts.py` now supports percentage-based trig
 
 ## 2026-12-16
 The SQLite backend in `src/db.py` uses WAL mode to support concurrent writes during high-frequency telemetry logging without locking errors.
+
+## 2026-12-16
+The environment loader in `src/config.py` validates required API keys on startup rather than deferring failure to the first telemetry call.
