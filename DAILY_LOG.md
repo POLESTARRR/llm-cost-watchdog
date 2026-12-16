@@ -1034,3 +1034,6 @@ Added retry logic with exponential backoff in `src/providers/openai.py` for tran
 
 ## 2026-12-15
 The CLI command in `ccost_cli.py` now supports outputting cost summaries in CSV format for easier spreadsheet export.
+
+## 2026-12-16
+In `src/aggregator.py`, sliding window calculations were updated to prevent memory accumulation during long-running daemon execution.
