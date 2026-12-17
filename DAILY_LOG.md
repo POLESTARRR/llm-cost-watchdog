@@ -1064,3 +1064,6 @@ The cache invalidation logic in `src/telemetry.py` now respects provider-specifi
 
 ## 2026-12-17
 In `src/aggregator.py`, sliding window calculations were updated to prevent memory accumulation during long-running daemon execution.
+
+## 2026-12-17
+In `src/models.py`, the CostEntry schema was extended to include a `region` field for multi-region cost breakdowns.
