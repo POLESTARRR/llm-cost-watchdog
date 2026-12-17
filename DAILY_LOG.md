@@ -1088,3 +1088,6 @@ The budget alert threshold in `src/alerts.py` now supports percentage-based trig
 
 ## 2026-12-17
 Added exception handling in `src/alerts.py` to prevent webhook dispatch failures from crashing the main background monitoring loop.
+
+## 2026-12-17
+Added retry logic with exponential backoff in `src/providers/openai.py` for transient 502/503 errors from the upstream API.
