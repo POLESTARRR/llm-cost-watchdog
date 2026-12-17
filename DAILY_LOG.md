@@ -1082,3 +1082,6 @@ The CLI command in `ccost_cli.py` now supports outputting cost summaries in CSV 
 
 ## 2026-12-17
 The SQLite backend in `src/db.py` uses WAL mode to support concurrent writes during high-frequency telemetry logging without locking errors.
+
+## 2026-12-17
+The budget alert threshold in `src/alerts.py` now supports percentage-based triggers in addition to absolute dollar amounts.
