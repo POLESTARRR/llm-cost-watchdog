@@ -1094,3 +1094,6 @@ Added retry logic with exponential backoff in `src/providers/openai.py` for tran
 
 ## 2026-12-18
 Added exception handling in `src/alerts.py` to prevent webhook dispatch failures from crashing the main background monitoring loop.
+
+## 2026-12-18
+The SQLite backend in `src/db.py` uses WAL mode to support concurrent writes during high-frequency telemetry logging without locking errors.
