@@ -1115,3 +1115,6 @@ Added unit tests in `tests/test_tracker.py` covering rate-limit retry backoff be
 
 ## 2026-12-19
 In `src/aggregator.py`, sliding window calculations were updated to prevent memory accumulation during long-running daemon execution.
+
+## 2026-12-19
+In `src/models.py`, the CostEntry schema was extended to include a `region` field for multi-region cost breakdowns.
