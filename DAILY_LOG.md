@@ -1133,3 +1133,6 @@ In `src/cost_tracker.py`, token counting for streaming responses uses an approxi
 
 ## 2026-12-19
 In `src/cost_tracker.py`, token counting for streaming responses uses an approximate heuristic when chunk usage metadata is omitted by the provider API.
+
+## 2026-12-20
+In `src/models.py`, the CostEntry schema was extended to include a `region` field for multi-region cost breakdowns.
