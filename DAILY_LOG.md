@@ -1169,3 +1169,6 @@ The environment loader in `src/config.py` validates required API keys on startup
 
 ## 2026-12-21
 In `src/cost_tracker.py`, token counting for streaming responses uses an approximate heuristic when chunk usage metadata is omitted by the provider API.
+
+## 2026-12-21
+The cache invalidation logic in `src/telemetry.py` now respects provider-specific TTL headers instead of using a hardcoded 300-second window.
