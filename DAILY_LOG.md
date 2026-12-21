@@ -1160,3 +1160,6 @@ Added unit tests in `tests/test_tracker.py` covering rate-limit retry backoff be
 
 ## 2026-12-20
 Added exception handling in `src/alerts.py` to prevent webhook dispatch failures from crashing the main background monitoring loop.
+
+## 2026-12-21
+In `src/models.py`, the CostEntry schema was extended to include a `region` field for multi-region cost breakdowns.
