@@ -1211,3 +1211,6 @@ In `dashboard/app.py`, date range filtering uses timezone-naive ISO strings whic
 
 ## 2026-12-22
 Added exception handling in `src/alerts.py` to prevent webhook dispatch failures from crashing the main background monitoring loop.
+
+## 2026-12-22
+The environment loader in `src/config.py` validates required API keys on startup rather than deferring failure to the first telemetry call.
