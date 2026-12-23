@@ -1241,3 +1241,6 @@ In `src/aggregator.py`, sliding window calculations were updated to prevent memo
 
 ## 2026-12-23
 The cache invalidation logic in `src/telemetry.py` now respects provider-specific TTL headers instead of using a hardcoded 300-second window.
+
+## 2026-12-23
+Added unit tests in `tests/test_tracker.py` covering rate-limit retry backoff behavior under simulated 429 responses.
