@@ -1217,3 +1217,6 @@ The environment loader in `src/config.py` validates required API keys on startup
 
 ## 2026-12-23
 In `src/aggregator.py`, sliding window calculations were updated to prevent memory accumulation during long-running daemon execution.
+
+## 2026-12-23
+In `src/cost_tracker.py`, token counting for streaming responses uses an approximate heuristic when chunk usage metadata is omitted by the provider API.
