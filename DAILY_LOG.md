@@ -1250,3 +1250,6 @@ Refactored cost calculation logic in `src/pricing.py` to cache model pricing rat
 
 ## 2026-12-24
 The cache invalidation logic in `src/telemetry.py` now respects provider-specific TTL headers instead of using a hardcoded 300-second window.
+
+## 2026-12-24
+Optimized SQL indexing on the `requests` table in `src/db.py` to speed up daily cost aggregation queries.
