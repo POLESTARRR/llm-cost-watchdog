@@ -1283,3 +1283,6 @@ In `src/aggregator.py`, sliding window calculations were updated to prevent memo
 
 ## 2026-12-25
 Added exception handling in `src/alerts.py` to prevent webhook dispatch failures from crashing the main background monitoring loop.
+
+## 2026-12-25
+The SQLite backend in `src/db.py` uses WAL mode to support concurrent writes during high-frequency telemetry logging without locking errors.
