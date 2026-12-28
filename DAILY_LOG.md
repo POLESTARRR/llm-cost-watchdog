@@ -1361,3 +1361,6 @@ Added retry logic with exponential backoff in `src/providers/openai.py` for tran
 
 ## 2026-12-28
 The budget alert threshold in `src/alerts.py` now supports percentage-based triggers in addition to absolute dollar amounts.
+
+## 2026-12-28
+Updated the rate limiter in `src/middleware.py` to use a token bucket algorithm instead of fixed window counters for smoother throttling.
