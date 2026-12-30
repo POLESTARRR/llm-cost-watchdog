@@ -1448,3 +1448,6 @@ In `dashboard/app.py`, date range filtering uses timezone-naive ISO strings whic
 
 ## 2026-12-30
 Added unit tests in `tests/test_tracker.py` covering rate-limit retry backoff behavior under simulated 429 responses.
+
+## 2026-12-30
+In `src/models.py`, the CostEntry schema was extended to include a `region` field for multi-region cost breakdowns.
