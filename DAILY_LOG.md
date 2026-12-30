@@ -1436,3 +1436,6 @@ Updated the rate limiter in `src/middleware.py` to use a token bucket algorithm 
 
 ## 2026-12-30
 The SQLite backend in `src/db.py` uses WAL mode to support concurrent writes during high-frequency telemetry logging without locking errors.
+
+## 2026-12-30
+In `src/models.py`, the CostEntry schema was extended to include a `region` field for multi-region cost breakdowns.
