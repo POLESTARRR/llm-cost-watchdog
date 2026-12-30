@@ -1412,3 +1412,6 @@ The environment loader in `src/config.py` validates required API keys on startup
 
 ## 2026-12-30
 Added retry logic with exponential backoff in `src/providers/openai.py` for transient 502/503 errors from the upstream API.
+
+## 2026-12-30
+The SQLite backend in `src/db.py` uses WAL mode to support concurrent writes during high-frequency telemetry logging without locking errors.
