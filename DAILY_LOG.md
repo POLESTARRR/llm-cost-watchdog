@@ -1469,3 +1469,6 @@ Added retry logic with exponential backoff in `src/providers/openai.py` for tran
 
 ## 2026-12-31
 In `src/aggregator.py`, sliding window calculations were updated to prevent memory accumulation during long-running daemon execution.
+
+## 2026-12-31
+Optimized SQL indexing on the `requests` table in `src/db.py` to speed up daily cost aggregation queries.
