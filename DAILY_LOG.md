@@ -1493,3 +1493,6 @@ The environment loader in `src/config.py` validates required API keys on startup
 
 ## 2027-01-01
 In `src/models.py`, the CostEntry schema was extended to include a `region` field for multi-region cost breakdowns.
+
+## 2027-01-01
+In `src/aggregator.py`, sliding window calculations were updated to prevent memory accumulation during long-running daemon execution.
