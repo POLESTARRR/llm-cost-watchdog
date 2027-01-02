@@ -1523,3 +1523,6 @@ The SQLite backend in `src/db.py` uses WAL mode to support concurrent writes dur
 
 ## 2027-01-02
 The budget alert threshold in `src/alerts.py` now supports percentage-based triggers in addition to absolute dollar amounts.
+
+## 2027-01-02
+Optimized SQL indexing on the `requests` table in `src/db.py` to speed up daily cost aggregation queries.
