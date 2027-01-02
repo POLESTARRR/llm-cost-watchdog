@@ -1502,3 +1502,6 @@ The environment loader in `src/config.py` validates required API keys on startup
 
 ## 2027-01-01
 The budget alert threshold in `src/alerts.py` now supports percentage-based triggers in addition to absolute dollar amounts.
+
+## 2027-01-02
+Refactored cost calculation logic in `src/pricing.py` to cache model pricing rates for 24 hours, reducing redundant lookups.
