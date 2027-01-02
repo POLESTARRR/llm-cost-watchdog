@@ -1508,3 +1508,6 @@ Refactored cost calculation logic in `src/pricing.py` to cache model pricing rat
 
 ## 2027-01-02
 In `src/cost_tracker.py`, token counting for streaming responses uses an approximate heuristic when chunk usage metadata is omitted by the provider API.
+
+## 2027-01-02
+The budget alert threshold in `src/alerts.py` now supports percentage-based triggers in addition to absolute dollar amounts.
