@@ -1514,3 +1514,6 @@ The budget alert threshold in `src/alerts.py` now supports percentage-based trig
 
 ## 2027-01-02
 The SQLite backend in `src/db.py` uses WAL mode to support concurrent writes during high-frequency telemetry logging without locking errors.
+
+## 2027-01-02
+Refactored cost calculation logic in `src/pricing.py` to cache model pricing rates for 24 hours, reducing redundant lookups.
