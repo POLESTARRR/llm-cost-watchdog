@@ -1505,3 +1505,6 @@ The budget alert threshold in `src/alerts.py` now supports percentage-based trig
 
 ## 2027-01-02
 Refactored cost calculation logic in `src/pricing.py` to cache model pricing rates for 24 hours, reducing redundant lookups.
+
+## 2027-01-02
+In `src/cost_tracker.py`, token counting for streaming responses uses an approximate heuristic when chunk usage metadata is omitted by the provider API.
